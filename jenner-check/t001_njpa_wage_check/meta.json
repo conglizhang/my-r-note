@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_njpa_wage_check",
+  "source_file": "data/check.sas",
+  "source_blob_sha": "7881ad6f2932fc011bbb5ecbbf2bf0f9224d8fb3",
+  "source_commit": "fbb3118ac8b357cf6fb388c718bcc745e514d9ac",
+  "notes": "Card & Krueger (1994) NJ-PA fast-food wage-survey check program: reads public.dat, derives employment/wage-change variables, runs PROC FREQ/MEANS/SORT/PRINT/REG (10 regression models across two blocks). Adapted: the legacy 'COMMENT ...;' opening statement rewritten as the documented '*...;' comment form (same no-op, same text); the VM/CMS 'CMS FI IN DISK...' FILEDEF + INFILE replaced with an inline DATALINES block sampling 30 of the file's 410 rows (every 14th row, for a realistic NJ/PA and wage mix) since the runner uploads only script source, not sibling data files. All PROC logic, options, and variable derivations are unmodified from data/check.sas."
+}
