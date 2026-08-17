@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T00:00:00Z",
+  "_captured_run_id": "r_b32bbb034fca413587e21926f2893a17",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote CHECK (30 rows, 67 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: Wrote SUB (0 rows, 67 columns).",
+    "NOTE: Wrote C1 (24 rows, 67 columns).",
+    "NOTE: PROC REG: processed 5 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
